@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "567675553658",
+    "project_id": "upwear-ecommerce",
+    "storage_bucket": "upwear-ecommerce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567675553658:android:86df9df3ad1d6bc58d38c3",
+        "android_client_info": {
+          "package_name": "com.upwear.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvcB3nVOjgihh9nDzsN0JK3V0kyoUJOlI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567675553658:android:c37785648fcf0d4c8d38c3",
+        "android_client_info": {
+          "package_name": "com.upwear.seller_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvcB3nVOjgihh9nDzsN0JK3V0kyoUJOlI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567675553658:android:46d29513df08c2fb8d38c3",
+        "android_client_info": {
+          "package_name": "com.upwear.userapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvcB3nVOjgihh9nDzsN0JK3V0kyoUJOlI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
